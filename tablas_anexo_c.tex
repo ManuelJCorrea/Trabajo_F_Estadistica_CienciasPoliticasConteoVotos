@@ -1,0 +1,89 @@
+% Tablas generadas automáticamente para el Anexo C (requiere \usepackage{booktabs})
+\begin{table}
+\caption{Escalado canónico $q=5$ (analítico vs. Monte Carlo)}
+\label{tab:C1}
+\begin{tabular}{rrrrrrrrr}
+\toprule
+N & ln Z N & H medio analitico & H medio MC & Delta star H analitico & Delta star H MC & Fluc relativa analitica & Fluc relativa MC & S over kB \\
+\midrule
+10 & 21.9470 & -7.6378 & -7.6469 & 1.7912 & 1.7933 & 0.2345 & 0.2345 & 13.5454 \\
+100 & 219.4700 & -76.3784 & -76.2950 & 5.6644 & 5.5794 & 0.0742 & 0.0731 & 135.4537 \\
+1000 & 2194.6999 & -763.7843 & -763.4990 & 17.9124 & 17.2711 & 0.0235 & 0.0226 & 1354.5372 \\
+100000 & 219469.9912 & -76378.4310 & -76378.2642 & 179.1236 & 182.7653 & 0.0023 & 0.0024 & 135453.7171 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}
+\caption{Ajuste MLE y test KS (bootstrap Lilliefors) de la LTR municipal (29N)}
+\label{tab:C2a}
+\begin{tabular}{lrlrrrrrr}
+\toprule
+Modelo LTR & Params k & Parametros MLE & Log Verosimilitud & AIC & BIC & Delta AIC & KS D continuo & KS p valor boot \\
+\midrule
+Normal (mu, sigma) & 2 & mu=1.4640, sigma=0.3826 & -3668.4044 & 7340.8087 & 7354.7848 & 471.6683 & 0.0624 & 0.0020 \\
+Skew-Normal (alpha, xi, omega) & 3 & alpha=1.8618, xi=1.0962, omega=0.5307 & -3431.5702 & 6869.1404 & 6890.1046 & 0.0000 & 0.0408 & 0.0020 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}
+\caption{Contraste multinomial canónico $q=5$ en 29N (FA 2026 depurado)}
+\label{tab:C2b}
+\begin{tabular}{lrlrrrrrrrrr}
+\toprule
+Modelo & Params k & Parametros MLE & Log Verosimilitud & AIC & BIC & Devianza G2 & gl & p valor G2 & Chi2 Pearson & D KL nats & V Cramer \\
+\midrule
+Nulo Uniforme (k=0) & 0 & epsilon\_a = 0 & -46020023.0336 & 92040046.0672 & 92040046.0672 & 7612287.6836 & 4 & 0.0000 & 6660719.4364 & 0.1331 & 0.2413 \\
+Canónico Espacial Lineal (k=1) & 1 & theta\_1=-0.3434 & -45496709.7617 & 90993421.5234 & 90993436.6921 & 6565661.1399 & 3 & 0.0000 & 6210034.8820 & 0.1148 & 0.2330 \\
+Canónico Espacial Cuadrático (k=2) & 2 & theta\_1=-0.7035, theta\_2=1.5632 & -43427606.2558 & 86855216.5116 & 86855246.8490 & 2427454.1281 & 2 & 0.0000 & 2402435.9769 & 0.0424 & 0.1449 \\
+Canónico Saturado / Referencia (k=4) & 4 & epsilon\_a = -ln(p\_emp,a / p\_emp,0) & -42213879.1918 & 84427766.3835 & 84427827.0583 & 0.0000 & 0 & NaN & 0.0000 & 0.0000 & 0.0000 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}
+\caption{Campos locales $h_{i,c}$ (Potts $q=3$) en el Congreso}
+\label{tab:C3}
+\begin{tabular}{lrrrrrr}
+\toprule
+Grupo & h No & h Abstencion & h Si & P emp No & P emp Abs & P emp Si \\
+\midrule
+GEH Bildu & -0.0842 & 1.0859 & -1.0017 & 0.4167 & 0.2222 & 0.3611 \\
+GJxCAT & 0.2442 & 0.3347 & -0.5789 & 0.4444 & 0.2500 & 0.3056 \\
+GMx & 1.1548 & -2.7583 & 1.6035 & 0.4444 & 0.0278 & 0.5278 \\
+GP & -0.5199 & -0.3935 & 0.9134 & 0.1944 & 0.1667 & 0.6389 \\
+GR & -0.1296 & -0.4139 & 0.5435 & 0.3889 & 0.1667 & 0.4444 \\
+GS & -0.4073 & -0.2232 & 0.6306 & 0.3333 & 0.1389 & 0.5278 \\
+GSUMAR & -0.2094 & 0.0885 & 0.1209 & 0.3889 & 0.1111 & 0.5000 \\
+GV (EAJ-PNV) & 0.3883 & 0.0734 & -0.4617 & 0.3889 & 0.1944 & 0.4167 \\
+GVOX & 0.2168 & -0.9239 & 0.7070 & 0.3611 & 0.1667 & 0.4722 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}
+\caption{Principales acoplamientos $J_{ij}$ con bootstrap $L_1$ y desglose de coincidencia (Potts $q=3$)}
+\label{tab:C4}
+\begin{tabular}{llrrrrrrrr}
+\toprule
+Grupo i & Grupo j & J ij & IC95 inf & IC95 sup & Prob no cero boot & Coinc emp & Coinc No & Coinc Si & Coinc ind \\
+\midrule
+GMx & GSUMAR & 1.9240 & 0.8425 & 3.0654 & 1.0000 & 0.8889 & 0.3889 & 0.4722 & 0.4398 \\
+GEH Bildu & GMx & 1.6636 & 0.4964 & 3.1052 & 0.9933 & 0.7778 & 0.3889 & 0.3611 & 0.3819 \\
+GS & GV (EAJ-PNV) & 1.6506 & 0.8819 & 3.1129 & 1.0000 & 0.7778 & 0.2778 & 0.4167 & 0.3765 \\
+GJxCAT & GVOX & 1.5158 & 0.7328 & 2.4698 & 0.9967 & 0.5278 & 0.1944 & 0.1944 & 0.3465 \\
+GS & GSUMAR & 1.4814 & 0.3524 & 3.0681 & 0.9933 & 0.8611 & 0.3333 & 0.4444 & 0.4090 \\
+GEH Bildu & GSUMAR & 1.2278 & 0.0000 & 2.9882 & 0.9433 & 0.8056 & 0.3889 & 0.3333 & 0.3673 \\
+GEH Bildu & GJxCAT & 1.1174 & 0.1616 & 2.0891 & 0.9833 & 0.6389 & 0.2500 & 0.2222 & 0.3511 \\
+GP & GV (EAJ-PNV) & 1.0247 & 0.3727 & 1.7890 & 0.9900 & 0.5278 & 0.1111 & 0.3611 & 0.3742 \\
+GR & GVOX & -0.9236 & -1.9025 & -0.1119 & 0.9767 & 0.1667 & 0.0000 & 0.1111 & 0.3781 \\
+GEH Bildu & GR & 0.8917 & 0.0000 & 2.1105 & 0.9367 & 0.7500 & 0.3611 & 0.3056 & 0.3596 \\
+GS & GVOX & -0.8534 & -1.8253 & -0.0000 & 0.9433 & 0.1944 & 0.0000 & 0.1667 & 0.3927 \\
+GP & GVOX & 0.8232 & 0.0000 & 1.6265 & 0.9400 & 0.5833 & 0.1667 & 0.3889 & 0.3997 \\
+GMx & GVOX & -0.7662 & -1.7715 & 0.0000 & 0.9533 & 0.1944 & 0.0278 & 0.1389 & 0.4144 \\
+GJxCAT & GR & 0.7576 & 0.0000 & 1.6600 & 0.9500 & 0.5556 & 0.2500 & 0.1944 & 0.3503 \\
+GP & GR & -0.7400 & -1.9060 & 0.0000 & 0.9467 & 0.2500 & 0.0278 & 0.1944 & 0.3873 \\
+\bottomrule
+\end{tabular}
+\end{table}
